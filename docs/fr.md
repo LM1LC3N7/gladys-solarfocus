@@ -181,3 +181,5 @@ Gladys ne remet jamais le chauffage en marche toute seule.
 - Pas encore pris en charge : compteurs d’énergie, solaire, modules d’eau chaude instantanée,
   circulation, photovoltaïque, états détaillés des circuits, ballons et chaudières, recharge unique
   d’eau chaude, température extérieure ou ambiante externe, SG Ready et blocage fournisseur.
+
+Solarfocus et son logo sont des marques de SOLARFOCUS GmbH. Cette intégration est non officielle, sans lien avec SOLARFOCUS GmbH ni approuvée par SOLARFOCUS GmbH.

@@ -180,6 +180,7 @@ to date at the end of every milestone.
   turn and 60 s of its arrival.
 - No `keywords` or `countries` in the manifest (AT, DE would fit; left out
   per the lot rules). Category: `climate`.
+- Logo (2026-12-09): permitted. Official logo from the header of https://www.solarfocus.com/en (Logo_ohne_unabhaengig.jpg, converted to PNG without any change); the imprint (/en/footer-bar/about-us) has only a general copyright clause, no logo rule. Owner SOLARFOCUS GmbH read in that imprint.
 
 ## Next patch
 

@@ -168,3 +168,5 @@ Gladys never turns the heating back on by itself.
 - Not supported yet: energy counters, solar, fresh water modules, circulation, photovoltaics, detailed
   states of circuits, tanks and boilers, one-time hot water charge, external outdoor or room
   temperature, SG Ready and utility lock.
+
+Solarfocus and its logo are trademarks of SOLARFOCUS GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by SOLARFOCUS GmbH.

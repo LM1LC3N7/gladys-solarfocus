@@ -67,3 +67,5 @@ see `THIRD_PARTY_NOTICES.md`).
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+Solarfocus and its logo are trademarks of SOLARFOCUS GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by SOLARFOCUS GmbH.

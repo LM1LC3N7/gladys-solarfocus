@@ -22,10 +22,10 @@ licensed under the Apache License, Version 2.0. In particular the Modbus
 register map, the component base addressing, and the recorded behaviour of the
 Solarfocus eco manager-touch controller originate there.
 
-This product is not affiliated with, endorsed by, or supported by
-Solarfocus GmbH. "Solarfocus", "eco manager-touch", "vampair", "therminator",
-"ecotop", "octoplus" and "Pellet Elegance" are trademarks of their respective
-owners.
+Solarfocus and its logo are trademarks of SOLARFOCUS GmbH. This integration is
+unofficial and is not affiliated with, endorsed or sponsored by SOLARFOCUS GmbH.
+"eco manager-touch", "vampair", "therminator", "ecotop", "octoplus" and "Pellet
+Elegance" are trademarks of their respective owners.
 ```
 
 Ported in `src/constants.js`, `src/modbus/protocol.js` and `src/model.js`:
